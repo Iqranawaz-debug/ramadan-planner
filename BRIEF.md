@@ -1,0 +1,92 @@
+# Ramadan Planner – build brief
+
+Output for this repo: `index.html` (the whole app, one self-contained page) and `GUIDE.md`
+(short guide, choices made, test results, honest list of anything unfinished).
+
+Build a complete, polished Ramadan Planner web app. Work through all phases in order.
+
+=== MY DETAILS ===
+City: Karachi (other major Pakistani cities selectable)
+Languages: English and Urdu (right-to-left)
+Ramadan start: 8 February 2027 (estimate, editable after moon sighting)
+Users: my family, mostly on Android phones
+Style: calm, modern, deep green and warm gold, light and dark mode
+
+=== RULES ===
+- I will be away. Do not ask questions. Make sensible choices, list them.
+- One self-contained web page. No login, ads or paid services.
+- Save data in the browser. Include backup, restore and reset.
+- Never write Quran verses, hadith or duas from memory. Leave a labelled space for me to add verified text.
+- Do not give religious rulings. Where opinions differ, offer a setting.
+- Test each phase and fix errors before moving on.
+
+=== PHASE 1: SETUP AND DESIGN ===
+- Welcome flow: name, city, language, start date, Quran target
+- Bottom menu: Today, Goals, Meals, Quran, More
+- Large tap areas, readable text, clear Urdu font, adjustable text size
+- Up to 6 profiles on one device, each with separate progress
+- Child profile with simple goals and stars
+
+=== PHASE 2: TODAY SCREEN ===
+- Ramadan day, Islamic and normal date, current ashra
+- Sehri and Iftar times with a live countdown
+- All five prayer times: Karachi method, Hanafi or Shafi Asr setting
+- Manual minute adjustment for each time
+- Today's goals, meals, Quran target and progress ring
+- Countdown to Ramadan before it begins, Eid message after it ends
+- Note to confirm times with the local mosque
+
+=== PHASE 3: GOALS AND WORSHIP ===
+- Five prayers: on time, late, missed, in congregation
+- Taraweeh: 8, 20 or custom rakats
+- Dhikr counter with custom targets
+- Custom goals: daily, weekly or one time
+- Fast status: completed, missed, excused, with private notes
+- Make-up fast counter that continues after Ramadan
+- Daily reflection and gratitude journal
+
+=== PHASE 4: MEALS AND GROCERIES ===
+- 30 Sehri and 30 Iftar plans with limited repetition
+- Affordable Pakistani food, with lighter choices to balance fried items
+- Each meal: ingredients, quantities, steps, cooking time
+- Filters: vegetarian, quick, budget, child-friendly
+- Swap, edit, favourite and add my own recipes
+- Quantities adjust to family size
+- Weekly grocery list by category, with checkboxes, prices and total
+- Iftar guest planner and a water tracker between Iftar and Sehri
+
+=== PHASE 5: QURAN TRACKER ===
+- 1, 2, 3 or custom completions, tracked by juz, surah or page
+- Adjustable total pages, because printed editions differ
+- Split the daily target across the five prayers
+- Recalculate kindly if I fall behind or read ahead
+- Bookmark, reading log, notes and estimated finish date
+- Check surah names and juz boundaries against a reliable source
+
+=== PHASE 6: LAST TEN NIGHTS, CHARITY AND EID ===
+- Special plan for the last ten nights, with odd nights highlighted
+- Itikaf checklist and personal dua list in my own words
+- Charity log with a monthly target
+- Zakat estimate: I enter assets, debts and the current nisab value. Show the calculation and advise confirming with a scholar
+- Eid checklist: clothes, gifts, Eidi budget, food, Fitrana
+
+=== PHASE 7: PROGRESS ===
+- 30-day calendar: tap any day to view or edit it
+- Charts for prayers, fasting, Quran and goals
+- Streaks, gentle badges and a weekly summary
+- End-of-Ramadan report that prints cleanly
+- Encouraging wording only. Never shame missed or excused days
+
+=== PHASE 8: TESTING ===
+- Small phone, tablet and desktop, in light and dark mode
+- Every screen in English and Urdu, with no cut-off text
+- Reload, backup, restore, profile switching and empty screens
+- Day change at midnight, 29 and 30 days, changed start date
+- Compare prayer times with a trusted timetable for 3 dates
+
+=== PHASE 9: DELIVERY ===
+Send the working app, a short guide, choices made, test results and an honest list of anything unfinished.
+
+PRIORITY if time or usage runs short: 1, 2, 3, 5, 4, 7, 6.
+Always complete Phases 8 and 9 for whatever was built.
+
