@@ -116,3 +116,54 @@ wording only, English and Urdu for every new screen, works on small Android phon
 - Water reminders between Iftar and Sehri (notification while the app is open).
 Add these to the welcome tour or a "What's new" card, test them like Phases 1-8,
 and add them to GUIDE.md.
+
+=== PHASE 11: MORE FEATURES (added later) ===
+Same rules as Phase 10.
+- Calendar export: download an .ics file with all Sehri and Iftar times (and
+  optionally the five prayers) for the month, with alarms, so the phone's own
+  calendar reminds the family even when the app is closed. Use the user's
+  adjusted times; note that times change if settings change.
+- Printable 30-day timetable (Sehri, Iftar, five prayers) for the fridge, A4,
+  English or Urdu.
+- My mosque: save one or more local mosques with their own jamaat times; show
+  the next jamaat on Today.
+- Iftar duty roster: who cooks, sets the table, washes up, per day, rotating
+  through the family profiles.
+- Ramadan budget: log spending by category (groceries, iftar, guests, Eidi,
+  charity), compare with a budget, simple chart.
+- Sleep and energy check-in: bedtime, wake time, nap, energy 1-5, gentle tips
+  about rest (no medical advice).
+- Kids corner: a 30-door surprise calendar that opens one door per day with a
+  star and a simple activity idea; sticker collection.
+- Easy view: extra-large, simplified Today screen for elderly family members
+  (times, countdown, fast check box only).
+- Accessibility settings: high contrast, reduce motion, haptic feedback on/off,
+  optional automatic dark mode after Maghrib.
+- Undo for deletions (snackbar), and the live countdown in the browser tab title.
+- Data safety: a schema version with migrations, recovery from corrupt or
+  missing localStorage, and a reminder to make a backup every 7 days.
+
+=== EXTRA TESTS AND CHECKS ===
+Add these to Phase 8 and report each result in GUIDE.md:
+- Automated accessibility scan (axe-core) on every screen in both languages;
+  fix all serious and critical issues.
+- Tap targets at least 44x44 px; text contrast at least 4.5:1 in light, dark
+  and high-contrast modes.
+- Keyboard-only navigation and visible focus on desktop.
+- Time zone: run the date tests with the browser in Asia/Karachi and in a
+  different zone (e.g. Europe/London) and make sure Karachi times stay correct.
+- Prayer times compared with a trusted timetable for 5 dates and 3 cities
+  (Karachi, Lahore, Islamabad); list any difference over 2 minutes.
+- Edge cases: Ramadan crossing a month boundary, start date moved forward and
+  back after data was entered, a leap year, very long names and notes, Urdu
+  and English mixed text, 6 full profiles with 30 days of data.
+- Backup: restore rejects a damaged or wrong file with a clear message; old
+  backups from an earlier schema version still restore.
+- Corrupt localStorage and full storage (quota exceeded) handled without a
+  crash, with a friendly message.
+- .ics file validates (correct format, times, alarms) and the printable
+  timetable fits A4.
+- Page works opened as a file and from a local web server; no console errors
+  or warnings on any screen; index.html size and first render time recorded.
+- A final end-to-end "family week" test: script 7 days of use by 3 profiles
+  (including a child) and check every screen, chart and report afterwards.
