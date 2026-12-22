@@ -90,3 +90,29 @@ Send the working app, a short guide, choices made, test results and an honest li
 PRIORITY if time or usage runs short: 1, 2, 3, 5, 4, 7, 6.
 Always complete Phases 8 and 9 for whatever was built.
 
+
+=== PHASE 10: EXTRA FEATURES (added later) ===
+Same rules apply: no Quran verses, hadith or duas written from memory (labelled
+spaces only), no religious rulings (settings where opinions differ), encouraging
+wording only, English and Urdu for every new screen, works on small Android phones.
+- Sehri and Iftar alerts: browser notifications plus vibration a set number of
+  minutes before each time (user chooses the minutes), optional gentle chime made
+  with the Web Audio API. Explain that alerts only work while the app is open.
+- Qibla compass: bearing to the Kaaba calculated from the chosen city; use the
+  phone's compass (DeviceOrientation) where available, otherwise show the bearing
+  in degrees with a static arrow. Advise checking with a local mosque.
+- Family view: every profile's day on one screen (fast, prayers, Quran, stars),
+  with no rankings or comparisons.
+- Share cards: a daily progress image drawn on a canvas, and an Iftar invitation
+  for the guest planner, shared with the Web Share API or a WhatsApp link, with a
+  download fallback.
+- 30-day kindness challenge: one simple, practical good-deed idea per day
+  (written by you, not religious text), in English and Urdu, with a checkbox.
+- Quran reading timer: start/stop timer that adds the session and pages read to
+  the reading log.
+- Moon phase (calculated) and an Eid countdown on the Today screen.
+- Sadqa jar: a jar graphic that fills as charity is logged toward the monthly
+  target.
+- Water reminders between Iftar and Sehri (notification while the app is open).
+Add these to the welcome tour or a "What's new" card, test them like Phases 1-8,
+and add them to GUIDE.md.
